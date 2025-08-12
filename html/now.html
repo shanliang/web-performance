@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Performance.now() Example</title>
+</head>
+
+<body>
+  <script>
+    const startTime = performance.now();
+    // 模拟代码执行
+    for (let i = 0; i < 1000000; i++) {
+      // 一些计算逻辑
+    }
+    const endTime = performance.now();
+    const executionTime = endTime - startTime;
+    console.log(`代码执行时间: ${executionTime} 毫秒`);
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PerformanceObserver Example</title>
+</head>
+
+<body>
+  <script>
+    const observer = new PerformanceObserver((list) => {
+      const entries = list.getEntries();
+      entries.forEach(entry => {
+        console.log(`${entry.name}: ${entry.duration} 毫秒`);
+      });
+    });
+    observer.observe({ type:'measure', buffered: true });
+
+    performance.mark('startTask');
+    // 模拟任务执行
+    setTimeout(() => {
+      performance.mark('endTask');
+      performance.measure('taskExecutionTime','startTask', 'endTask');
+    }, 1000);
+  </script>
+</body>
+
+</html>

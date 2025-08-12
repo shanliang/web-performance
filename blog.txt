@@ -1,0 +1,6 @@
+资料
+https://cloud.tencent.com/developer/article/2418003
+https://github.com/GoogleChrome/web-vitals
+
+AI提示词
+https://github.com/GoogleChrome/web-vitals?tab=readme-ov-file#basic-usage阅读文章写个demo 直接用格式html 能直接打开浏览器运行 输出页面的lcp 等性能指标信息
